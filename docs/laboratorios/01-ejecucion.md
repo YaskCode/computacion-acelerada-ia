@@ -19,6 +19,8 @@ Los laboratorios enseñan a reconocer el acelerador y verificar la ejecución. E
 
 ## Práctica complementaria · Ejecución y selección de infraestructura
 
+Material de consulta, no constituye un tercer laboratorio obligatorio. El ejemplo docente utiliza JAX; traslade el método de medición y control de calidad al framework y backend asignados, por ejemplo PyTorch + TorchTPU o PyTorch + CUDA, sin obligación de migrar el componente a JAX.
+
 **Objetivo.** Detectar el backend, medir una carga tensorial y decidir cómo trasladar el procedimiento a un componente Wellness.
 
 1. En un entorno Python aislado instala JAX según la [guía oficial](https://docs.jax.dev/en/latest/installation.html). Para una línea base CPU usa `python -m pip install jax` y `JAX_PLATFORMS=cpu python bench.py` en una shell POSIX. Conserva las versiones con `python -m pip freeze`. En GPU o TPU utiliza la instalación compatible del entorno y verifica el dispositivo impreso antes de registrar la ejecución.

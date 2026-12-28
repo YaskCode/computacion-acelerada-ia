@@ -3,7 +3,7 @@
 Universidad del Zulia · Facultad Experimental de Ciencias · División de Estudios para Graduados
 Maestría en Tecnología de Información y Comunicación · Dra. Yaskelly Yedra
 
-Asignatura de 32 horas y 2 unidades crédito. El trabajo práctico evoluciona la **Plataforma Inteligente Wellness 2.0** mediante ejecución acelerada, optimización experimental y despliegue escalable.
+Asignatura de 32 horas y 2 unidades crédito. El trabajo práctico evoluciona un componente de IA mediante ejecución acelerada, optimización experimental y despliegue escalable. En la [edición 2026](docs/ediciones/2026/README.md), el caso de estudio es la **Plataforma Inteligente Wellness 2.0**.
 
 | Tema | Laboratorio | Evaluación |
 |---|---|---|
@@ -12,6 +12,8 @@ Asignatura de 32 horas y 2 unidades crédito. El trabajo práctico evoluciona la
 | [Escalabilidad](docs/temas/03-escalabilidad.md) | [3A · TPU en GKE](docs/laboratorios/03a-tpu-gke.md) · [3B · Serving y autoescalado](docs/laboratorios/03b-serving-autoescalado.md) · [Guía y práctica complementaria](docs/laboratorios/03-serving.md) | [Sprint 3](docs/sprints/03-escalar.md) · 15 % |
 
 - [Programa, metodología y cronograma](docs/programa/syllabus.md)
+- [Matriz de trazabilidad académica](docs/programa/matriz-trazabilidad.md)
+- [Ediciones académicas y plantilla para futuros periodos](docs/ediciones/README.md)
 - [Proyecto final y continuidad curricular](docs/proyecto-final/README.md) · 45 %
 - [Propuestas de rúbricas](docs/rubricas/README.md) · incluye el 10 % de asistencia y participación
 - [Protocolo de benchmarking y evidencias TPU](docs/laboratorios/protocolo.md)
@@ -19,7 +21,12 @@ Asignatura de 32 horas y 2 unidades crédito. El trabajo práctico evoluciona la
 - [Herramientas, infraestructura y costos](docs/recursos/infraestructura.md)
 - [Flujo GitHub, integridad académica y uso responsable de IA](docs/politicas/README.md)
 
-El código y las entregas de cada equipo se mantienen en [YaskCode-laboratory](https://github.com/YaskCode-laboratory).
+## Edición 2026 · Wellness 2.0
+
+- [Ficha de la edición](docs/ediciones/2026/README.md)
+- [Equipos, aceleradores, encoders, métricas e issues](docs/ediciones/2026/equipos-e-infraestructura.md)
+
+El código y las entregas de esta edición se mantienen en [YaskCode-laboratory](https://github.com/YaskCode-laboratory). Las asignaciones específicas se guardan por edición para preservar la reutilización de la estructura académica.
 
 ## Documentos originales del curso
 

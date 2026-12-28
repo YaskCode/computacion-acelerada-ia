@@ -19,3 +19,5 @@ Los puntos distribuyen el peso de cada actividad del [plan de evaluación del cu
 | Asistencia y participación | Asistencia registrada (5), aportes y discusión (5) | 10 |
 
 Valora las limitaciones con su evidencia y el alcance realmente verificado. Una mejora negativa o nula es interpretable si el método y los controles la sustentan. En el proyecto final se evalúa la integración de resultados y decisiones.
+
+Las evidencias de los laboratorios pueden apoyar los criterios de los sprints y los aportes de participación según el alcance definido por la docente. Las prácticas complementarias son material de consulta: no generan una evaluación adicional independiente. Mantener las ponderaciones evita duplicar la calificación de una misma evidencia. Consulte la [matriz de trazabilidad](../programa/matriz-trazabilidad.md) y el [protocolo experimental](../laboratorios/protocolo.md).

@@ -11,17 +11,21 @@ Selección del programa académico, pp. 7–8, con recursos complementarios de l
 
 - Laboratorios del Tema 1: [TPUs in Colab — JAX](https://colab.research.google.com/notebooks/tpu.ipynb) y [Introduction to TorchTPU](https://github.com/google-pytorch/torch_tpu/blob/main/docs/intro_to_torchtpu.md) ([notebook en Colab](https://colab.research.google.com/github/google-pytorch/torch_tpu/blob/0.2.0-docs/docs/notebooks/intro_to_torchtpu.ipynb)).
 
-## Optimización y escalabilidad
+## Optimización
 
 - [JAX para cargas de IA](https://docs.jax.dev/), [benchmarking en JAX](https://docs.jax.dev/en/latest/benchmarking.html) y [OpenXLA](https://openxla.org/).
 - NVIDIA. [TensorRT](https://docs.nvidia.com/deeplearning/tensorrt/). Google Cloud. [Cloud TPU Performance Guide](https://cloud.google.com/tpu/docs/performance-guide).
-- Dean y Ghemawat. [MapReduce: Simplified Data Processing on Large Clusters](https://research.google/pubs/pub62/).
-- Google Cloud. [Architecture Center](https://cloud.google.com/architecture), [guías de arquitectura IA/ML](https://cloud.google.com/architecture/ai-ml) y [Vertex AI](https://cloud.google.com/vertex-ai/docs).
-- Herramientas. [Google Colab](https://colab.research.google.com/), [GitHub](https://github.com/), [Python](https://www.python.org/) y [Docker](https://docs.docker.com/).
-
 - Laboratorios del Tema 2: [Gemma Distributed Fine-tuning on TPU](https://colab.research.google.com/github/googlecolab/colabtools/blob/main/notebooks/Gemma_Distributed_Fine_tuning_on_TPU.ipynb), [FLUX optimization — TorchTPU](https://github.com/google-pytorch/torch_tpu/blob/0.2.0-docs/docs/case_studies_flux.md) ([notebook en Colab](https://colab.research.google.com/github/google-pytorch/torch_tpu/blob/0.2.0-docs/docs/notebooks/case_studies_flux.ipynb) · [tutorial completo y XProf](https://github.com/google-pytorch/torch_tpu/blob/0.2.0-docs/examples/FLUX_optimization/README.md)).
 
+## Escalabilidad e infraestructura
+
+- Dean y Ghemawat. [MapReduce: Simplified Data Processing on Large Clusters](https://research.google/pubs/pub62/).
+- Google Cloud. [Architecture Center](https://cloud.google.com/architecture), [guías de arquitectura IA/ML](https://cloud.google.com/architecture/ai-ml) y [Vertex AI](https://cloud.google.com/vertex-ai/docs).
 - Laboratorios del Tema 3: [Deploy TPU workloads in GKE Standard](https://docs.cloud.google.com/kubernetes-engine/docs/how-to/tpus), [Serve an LLM using TPU Trillium on GKE with vLLM](https://docs.cloud.google.com/kubernetes-engine/docs/tutorials/serve-vllm-tpu) y [Best practices for autoscaling LLM inference workloads with TPUs](https://docs.cloud.google.com/kubernetes-engine/docs/best-practices/machine-learning/inference/autoscaling-tpu).
+
+## Herramientas transversales
+
+- [Google Colab](https://colab.research.google.com/), [GitHub](https://github.com/), [Python](https://www.python.org/) y [Docker](https://docs.docker.com/).
 
 ## Lecturas complementarias
 

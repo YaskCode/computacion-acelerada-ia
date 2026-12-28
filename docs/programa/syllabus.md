@@ -26,7 +26,9 @@ Sesiones de clase, discusión de artículos científicos o arbitrados, laborator
 | [Proyecto final](../proyecto-final/README.md) | 01/12/2026 | 45 % |
 | Asistencia y participación | Continua | 10 % |
 
-Los laboratorios preparan y generan evidencias para los sprints correspondientes. Las [rúbricas](../rubricas/README.md) detallan cómo se aplica la ponderación de esta edición del curso. Esta tabla actualiza los pesos de evaluación del programa original incluido abajo.
+Los seis laboratorios preparan y generan evidencias para los sprints correspondientes; las tres prácticas complementarias son material de consulta. Consulte la [matriz de trazabilidad](matriz-trazabilidad.md) para relacionar objetivos, aprendizaje, actividades y entregables. La evidencia formativa contribuye a los criterios de los sprints y a la participación según las instrucciones de la docente, sin incorporar ponderaciones adicionales.
+
+Los datos de cada cohorte se conservan en [ediciones académicas](../ediciones/README.md). Las fechas registradas en esta tabla son las del programa y se mantienen sin modificar hasta que la docente confirme el cronograma efectivo.  Las [rúbricas](../rubricas/README.md) detallan cómo se aplica la ponderación de esta edición del curso. Esta tabla actualiza los pesos de evaluación del programa original incluido abajo.
 
 Fuentes primarias:
 

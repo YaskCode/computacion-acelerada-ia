@@ -8,6 +8,16 @@ Prepara un entorno reproducible para ejecutar un componente de IA de Wellness 2.
 - **Implementación.** Commit, dependencias, comandos y evidencia de ejecución del componente. Identifica dónde se aplica XLA, cuando corresponda.
 - **Evaluación inicial.** Tiempo, recursos, comparación cuando sea viable y limitaciones por dispositivo. Documenta la ruta CPU y los pasos de validación pendientes cuando falte acelerador.
 
+## Criterios comunes de verificación y continuidad
+
+- Caracterizar la carga y conservar el modelo, datos y configuración de referencia. Para un encoder de embeddings: texto → tokenizer → encoder → pooling → normalización → embedding; conservar la semántica definida por el modelo.
+- Establecer CPU como referencia y medir el acelerador asignado con el mismo código, revisión y entradas comparables. Si existe una limitación técnica, documentarla y acordar con la docente cómo se completará la validación.
+- Guardar evidencia real del dispositivo, primera ejecución y estado estable, latencia p50/p95, throughput, calidad del componente y utilización/memoria cuando esté disponible. Registrar costos estimados y uso real cuando corresponda.
+- Entregar script reproducible, comando, configuración, SHA completo de la ejecución, dependencias y muestras crudas. Los notebooks didácticos no son sustitutos del script.
+- Identificar la línea base y sus limitaciones antes de formular una hipótesis para el [Sprint 2](02-optimizar.md).
+
+Consulte el [protocolo de benchmarking](../laboratorios/protocolo.md) y las [asignaciones de la edición correspondiente](../ediciones/README.md). Las instrucciones específicas de los issues se mantienen bajo control docente.
+
 ## Preparación: laboratorios del Tema 1
 
 - [1A · TPUs in Colab — JAX](../laboratorios/01a-jax-colab.md): detección de dispositivos, operaciones y distribución de arrays.
