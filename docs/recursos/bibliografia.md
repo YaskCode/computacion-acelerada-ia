@@ -21,6 +21,8 @@ Selección del programa académico, pp. 7–8, con recursos complementarios de l
 
 - Laboratorios del Tema 2: [Gemma Distributed Fine-tuning on TPU](https://colab.research.google.com/github/googlecolab/colabtools/blob/main/notebooks/Gemma_Distributed_Fine_tuning_on_TPU.ipynb), [FLUX optimization — TorchTPU](https://github.com/google-pytorch/torch_tpu/blob/0.2.0-docs/docs/case_studies_flux.md) ([notebook en Colab](https://colab.research.google.com/github/google-pytorch/torch_tpu/blob/0.2.0-docs/docs/notebooks/case_studies_flux.ipynb) · [tutorial completo y XProf](https://github.com/google-pytorch/torch_tpu/blob/0.2.0-docs/examples/FLUX_optimization/README.md)).
 
+- Laboratorios del Tema 3: [Deploy TPU workloads in GKE Standard](https://docs.cloud.google.com/kubernetes-engine/docs/how-to/tpus), [Serve an LLM using TPU Trillium on GKE with vLLM](https://docs.cloud.google.com/kubernetes-engine/docs/tutorials/serve-vllm-tpu) y [Best practices for autoscaling LLM inference workloads with TPUs](https://docs.cloud.google.com/kubernetes-engine/docs/best-practices/machine-learning/inference/autoscaling-tpu).
+
 ## Lecturas complementarias
 
 - Jouppi et al. (2017). [In-Datacenter Performance Analysis of a Tensor Processing Unit](https://arxiv.org/abs/1704.04760).

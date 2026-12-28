@@ -6,4 +6,12 @@ Define un objetivo de servicio para latencia y errores, y mide con demanda estab
 
 Para decidir entre configuraciones usa costo por solicitud exitosa junto con latencia y tasa de éxito. Registra las dependencias remotas y sus límites. Valida salud, timeouts, control de acceso y reversión antes de proponer la puesta en producción.
 
-[Laboratorio](../laboratorios/03-serving.md) · [Sprint 3](../sprints/03-escalar.md)
+GKE Standard ilustra la separación entre infraestructura (cluster, node pool, nodo y acelerador) y ejecución del workload (Pod y contenedor). Para serving, el Service permite alcanzar los Pods del Deployment; el HPA ajusta las réplicas según métricas configuradas. El aumento de réplicas requiere capacidad disponible y tiempo de arranque, y puede aumentar los costos. La estrategia de escalado de nodos es distinta del HPA.
+
+## Laboratorios del Tema 3
+
+- [3A · Infraestructura TPU en GKE Standard](../laboratorios/03a-tpu-gke.md)
+- [3B · Serving y Autoescalado sobre TPU Trillium en GKE](../laboratorios/03b-serving-autoescalado.md)
+- [Guía de laboratorios y práctica complementaria de serving y pruebas de carga](../laboratorios/03-serving.md)
+
+[Sprint 3](../sprints/03-escalar.md)

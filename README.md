@@ -9,7 +9,7 @@ Asignatura de 32 horas y 2 unidades crédito. El trabajo práctico evoluciona la
 |---|---|---|
 | [Fundamentos](docs/temas/01-fundamentos.md) | [1A · JAX en Colab](docs/laboratorios/01a-jax-colab.md) · [1B · TorchTPU](docs/laboratorios/01b-torchtpu.md) · [Guía y práctica complementaria](docs/laboratorios/01-ejecucion.md) | [Sprint 1](docs/sprints/01-ejecutar.md) · 15 % |
 | [Optimización](docs/temas/02-optimizacion.md) | [2A · Gemma + LoRA](docs/laboratorios/02a-gemma-lora.md) · [2B · TorchTPU + FLUX](docs/laboratorios/02b-torchtpu-flux.md) · [Guía y práctica complementaria](docs/laboratorios/02-optimizar.md) | [Sprint 2](docs/sprints/02-optimizar.md) · 15 % |
-| [Escalabilidad](docs/temas/03-escalabilidad.md) | [Serving y carga](docs/laboratorios/03-serving.md) | [Sprint 3](docs/sprints/03-escalar.md) · 15 % |
+| [Escalabilidad](docs/temas/03-escalabilidad.md) | [3A · TPU en GKE](docs/laboratorios/03a-tpu-gke.md) · [3B · Serving y autoescalado](docs/laboratorios/03b-serving-autoescalado.md) · [Guía y práctica complementaria](docs/laboratorios/03-serving.md) | [Sprint 3](docs/sprints/03-escalar.md) · 15 % |
 
 - [Programa, metodología y cronograma](docs/programa/syllabus.md)
 - [Proyecto final y continuidad curricular](docs/proyecto-final/README.md) · 45 %
