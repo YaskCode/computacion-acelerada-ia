@@ -7,7 +7,7 @@ Asignatura de 32 horas y 2 unidades crédito. El trabajo práctico evoluciona la
 
 | Tema | Laboratorio | Evaluación |
 |---|---|---|
-| [Fundamentos](docs/temas/01-fundamentos.md) | [CPU, GPU y TPU](docs/laboratorios/01-ejecucion.md) | [Sprint 1](docs/sprints/01-ejecutar.md) · 15 % |
+| [Fundamentos](docs/temas/01-fundamentos.md) | [1A · JAX en Colab](docs/laboratorios/01a-jax-colab.md) · [1B · TorchTPU](docs/laboratorios/01b-torchtpu.md) · [Guía y práctica complementaria](docs/laboratorios/01-ejecucion.md) | [Sprint 1](docs/sprints/01-ejecutar.md) · 15 % |
 | [Optimización](docs/temas/02-optimizacion.md) | [Profiling y benchmark](docs/laboratorios/02-optimizar.md) | [Sprint 2](docs/sprints/02-optimizar.md) · 15 % |
 | [Escalabilidad](docs/temas/03-escalabilidad.md) | [Serving y carga](docs/laboratorios/03-serving.md) | [Sprint 3](docs/sprints/03-escalar.md) · 15 % |
 

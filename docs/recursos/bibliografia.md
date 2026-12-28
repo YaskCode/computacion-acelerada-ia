@@ -9,6 +9,8 @@ Selección del programa académico, pp. 7–8, con recursos complementarios de l
 - NVIDIA. [CUDA C++ Programming Guide](https://docs.nvidia.com/cuda/) y [Deep Learning Performance Guide](https://docs.nvidia.com/deeplearning/performance/).
 - Documentación de [TensorFlow](https://www.tensorflow.org/), [PyTorch](https://pytorch.org/docs/), [JAX](https://docs.jax.dev/), [PyTorch/XLA](https://docs.pytorch.org/xla/) y [OpenXLA](https://openxla.org/).
 
+- Laboratorios del Tema 1: [TPUs in Colab — JAX](https://colab.research.google.com/notebooks/tpu.ipynb) y [Introduction to TorchTPU](https://github.com/google-pytorch/torch_tpu/blob/main/docs/intro_to_torchtpu.md) ([notebook en Colab](https://colab.research.google.com/github/google-pytorch/torch_tpu/blob/0.2.0-docs/docs/notebooks/intro_to_torchtpu.ipynb)).
+
 ## Optimización y escalabilidad
 
 - [JAX para cargas de IA](https://docs.jax.dev/), [benchmarking en JAX](https://docs.jax.dev/en/latest/benchmarking.html) y [OpenXLA](https://openxla.org/).

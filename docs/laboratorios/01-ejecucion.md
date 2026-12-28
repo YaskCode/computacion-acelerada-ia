@@ -1,4 +1,23 @@
-# Laboratorio 1 · Ejecución y selección de infraestructura
+# Laboratorios Tema 1 · Primer contacto con TPU usando JAX y TorchTPU
+
+Antes de utilizar la infraestructura específica del Sprint 1, realizaremos dos experiencias introductorias con recursos oficiales: identificación de dispositivos, operaciones tensoriales y dos rutas de programación para TPU.
+
+| Laboratorio | Recurso oficial | Enfoque |
+|---|---|---|
+| [1A · TPUs in Colab — JAX](01a-jax-colab.md) | [Abrir Colab](https://colab.research.google.com/notebooks/tpu.ipynb) | Backend, `jax.Array`, mesh, sharding y `jax.jit` |
+| [1B · Introducción a TorchTPU desde PyTorch](01b-torchtpu.md) | [Abrir Colab](https://colab.research.google.com/github/google-pytorch/torch_tpu/blob/0.2.0-docs/docs/notebooks/intro_to_torchtpu.ipynb) · [Guía](https://github.com/google-pytorch/torch_tpu/blob/main/docs/intro_to_torchtpu.md) | `torch.device("tpu")`, tensores, multiplicación matricial y transferencia a CPU |
+
+## Uso de recursos y créditos
+
+Utilice preferentemente los runtimes TPU administrados de Google Colab. El nivel gratuito no consume por sí mismo créditos del proyecto Google Cloud, pero la disponibilidad de TPU, el hardware y los límites no están garantizados ([FAQ de Colab](https://research.google.com/colaboratory/faq.html)). Si no dispone de un runtime compatible, documente la limitación y consulte a la docente antes de aprovisionar infraestructura facturable.
+
+Reserve los créditos del proyecto para las ejecuciones controladas de los sprints. Colab es un entorno didáctico, no una sustitución de la infraestructura asignada a cada equipo.
+
+## Relación con el Sprint 1
+
+Los laboratorios enseñan a reconocer el acelerador y verificar la ejecución. En el [Sprint 1](../sprints/01-ejecutar.md), cada equipo debe trasladar esos conocimientos a su componente real de Wellness 2.0, usando CPU como referencia y el acelerador asignado, con un script reproducible, configuración, comando, commit, evidencia y métricas de calidad y rendimiento. Los notebooks introductorios no sustituyen el script ni las evidencias del sprint.
+
+## Práctica complementaria · Ejecución y selección de infraestructura
 
 **Objetivo.** Detectar el backend, medir una carga tensorial y decidir cómo trasladar el procedimiento a un componente Wellness.
 
