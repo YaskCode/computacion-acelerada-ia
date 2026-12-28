@@ -19,6 +19,8 @@ Selección del programa académico, pp. 7–8, con recursos complementarios de l
 - Google Cloud. [Architecture Center](https://cloud.google.com/architecture), [guías de arquitectura IA/ML](https://cloud.google.com/architecture/ai-ml) y [Vertex AI](https://cloud.google.com/vertex-ai/docs).
 - Herramientas. [Google Colab](https://colab.research.google.com/), [GitHub](https://github.com/), [Python](https://www.python.org/) y [Docker](https://docs.docker.com/).
 
+- Laboratorios del Tema 2: [Gemma Distributed Fine-tuning on TPU](https://colab.research.google.com/github/googlecolab/colabtools/blob/main/notebooks/Gemma_Distributed_Fine_tuning_on_TPU.ipynb), [FLUX optimization — TorchTPU](https://github.com/google-pytorch/torch_tpu/blob/0.2.0-docs/docs/case_studies_flux.md) ([notebook en Colab](https://colab.research.google.com/github/google-pytorch/torch_tpu/blob/0.2.0-docs/docs/notebooks/case_studies_flux.ipynb) · [tutorial completo y XProf](https://github.com/google-pytorch/torch_tpu/blob/0.2.0-docs/examples/FLUX_optimization/README.md)).
+
 ## Lecturas complementarias
 
 - Jouppi et al. (2017). [In-Datacenter Performance Analysis of a Tensor Processing Unit](https://arxiv.org/abs/1704.04760).
